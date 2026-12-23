@@ -1,0 +1,171 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101722">
+    <meta name="description" content="Portfolio ส่วนตัวของ Suttipong Jate นักศึกษาและนักออกแบบเว็บไซต์รุ่นใหม่">
+    <title>Suttipong Jate — Portfolio</title>
+
+    <!-- ฟอนต์ Prompt รองรับภาษาไทยและอังกฤษ -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- แถบนำทางหลัก: ลิงก์จะเลื่อนไปยังแต่ละ section อย่างนุ่มนวล -->
+    <header class="site-header">
+        <nav class="container navbar" aria-label="เมนูหลัก">
+            <a class="logo" href="#home" aria-label="กลับไปหน้าแรก">suttipong<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact" class="nav-contact">Contact <span aria-hidden="true">↗</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero: เปลี่ยนชื่อ คำแนะนำตัว และ URL รูปภาพได้ตามต้องการ -->
+        <section class="hero container" id="home">
+            <div class="hero-copy">
+                <p class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES</p>
+                <h1>สวัสดีครับ ผม<br><span>Suttipong Jate</span></h1>
+                <p class="hero-role">นักศึกษา <span>·</span> นักออกแบบและพัฒนาเว็บไซต์</p>
+                <p class="hero-description">ผมชอบเปลี่ยนไอเดียให้กลายเป็นประสบการณ์ดิจิทัลที่เรียบง่าย ใช้งานได้จริง และมีเอกลักษณ์</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="button button-primary">ชมผลงาน <span aria-hidden="true">↘</span></a>
+                    <!-- เปลี่ยน assets/cv.pdf เป็นตำแหน่งไฟล์ CV จริงของคุณ -->
+                    <a href="assets/cv.pdf" class="button button-secondary" download>ดาวน์โหลด CV <span aria-hidden="true">↓</span></a>
+                </div>
+                <div class="hero-meta"><span>📍 กรุงเทพฯ ประเทศไทย</span><span>✦ กำลังเรียนรู้และเติบโต</span></div>
+            </div>
+            <div class="hero-visual">
+                <div class="portrait-frame">
+                    <!-- เปลี่ยน URL ด้านล่างเป็นรูปโปรไฟล์ของคุณ -->
+                    <img class="profile" src="profile.jpg" alt="รูปโปรไฟล์ของ Suttipong Jate">
+                </div>
+                <div class="floating-note"><span class="note-star">✳</span><span>DESIGN<br>WITH PURPOSE</span></div>
+                <span class="visual-index">01 / 04</span>
+            </div>
+        </section>
+
+        <!-- About และทักษะหลัก -->
+        <section class="section container" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">A LITTLE ABOUT ME</p>
+                <h2>ออกแบบด้วยความคิด<br><span>พัฒนาอย่างตั้งใจ</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-copy">
+                    <p class="lead">ผมเป็นนักศึกษาที่หลงใหลในการออกแบบและเทคโนโลยี เชื่อว่าเว็บไซต์ที่ดีควรทั้งสวย ใช้งานง่าย และเข้าถึงได้สำหรับทุกคน</p>
+                    <p>ตอนนี้ผมกำลังฝึกฝนทักษะด้าน Front-end และ UI design ผ่านโปรเจกต์เล็ก ๆ พร้อมเปิดรับโอกาสทำงานร่วมกับทีมและเรียนรู้สิ่งใหม่เสมอ</p>
+                    <a class="text-link" href="#contact">มาทำอะไรดี ๆ ด้วยกัน <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="skills-panel">
+                    <div class="panel-title"><h3>ทักษะที่ใช้</h3><span>SKILLS & TOOLS</span></div>
+                    <div class="skills">
+                        <span class="skill"><b>01</b> HTML5</span>
+                        <span class="skill"><b>02</b> CSS3</span>
+                        <span class="skill"><b>03</b> JavaScript</span>
+                        <span class="skill"><b>04</b> Figma</span>
+                        <span class="skill"><b>05</b> Responsive Design</span>
+                        <span class="skill"><b>06</b> Canva</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ผลงาน 6 ชิ้น: เปลี่ยนภาพ ชื่อ คำอธิบาย และแท็กให้ตรงกับผลงานจริง -->
+        <section class="section projects-section" id="projects">
+            <div class="container">
+                <div class="section-topline">
+                    <div class="section-heading">
+                        <p class="eyebrow">SELECTED WORK · 2024—2026</p>
+                        <h2>ผลงานที่คัดมา<span>.</span></h2>
+                    </div>
+                    <p class="section-aside">ไอเดียเล็ก ๆ ที่กลายเป็น<br>ประสบการณ์ที่จับต้องได้</p>
+                </div>
+                <div class="project-grid">
+                    <article class="project-card">
+                        <a class="project-image" href="#contact" aria-label="สอบถามเกี่ยวกับ Personal Portfolio">
+                            <img src="https://placehold.co/800x560/28384a/e8c779?text=Portfolio+Website" alt="ตัวอย่างหน้าเว็บไซต์ Portfolio" loading="lazy"><span class="project-number">01</span><span class="project-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <div class="project-info"><div><p class="project-type">WEB DESIGN · 2026</p><h3>Personal Portfolio</h3></div><p class="project-description">เว็บไซต์แนะนำตัวที่เล่าเรื่องผ่านงานออกแบบเรียบง่าย</p><div class="tags"><span>HTML</span><span>CSS</span><span>Responsive</span></div></div>
+                    </article>
+                    <article class="project-card">
+                        <a class="project-image" href="#contact" aria-label="สอบถามเกี่ยวกับ Cafe Finder">
+                            <img src="https://placehold.co/800x560/493c32/f1d8ae?text=Cafe+Finder" alt="ตัวอย่างแอปพลิเคชันค้นหาร้านกาแฟ" loading="lazy"><span class="project-number">02</span><span class="project-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <div class="project-info"><div><p class="project-type">UI/UX CONCEPT · 2026</p><h3>Cafe Finder</h3></div><p class="project-description">แนวคิดแอปค้นหาร้านกาแฟบรรยากาศดีใกล้ตัว</p><div class="tags"><span>Figma</span><span>UI Design</span><span>Prototype</span></div></div>
+                    </article>
+                    <article class="project-card">
+                        <a class="project-image" href="#contact" aria-label="สอบถามเกี่ยวกับ Study Planner">
+                            <img src="https://placehold.co/800x560/35433b/dce4b5?text=Study+Planner" alt="ตัวอย่างหน้า Study Planner" loading="lazy"><span class="project-number">03</span><span class="project-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <div class="project-info"><div><p class="project-type">WEB APP · 2025</p><h3>Study Planner</h3></div><p class="project-description">ตัวช่วยจัดตารางอ่านหนังสือและติดตามเป้าหมาย</p><div class="tags"><span>JavaScript</span><span>CSS</span><span>UX</span></div></div>
+                    </article>
+                    <article class="project-card">
+                        <a class="project-image" href="#contact" aria-label="สอบถามเกี่ยวกับ Brand Identity">
+                            <img src="https://placehold.co/800x560/42394b/e4c9dc?text=Brand+Identity" alt="ตัวอย่างงานออกแบบอัตลักษณ์แบรนด์" loading="lazy"><span class="project-number">04</span><span class="project-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <div class="project-info"><div><p class="project-type">BRANDING · 2025</p><h3>Brand Identity</h3></div><p class="project-description">ออกแบบภาพลักษณ์ให้ร้านขนมโฮมเมดขนาดเล็ก</p><div class="tags"><span>Canva</span><span>Color</span><span>Branding</span></div></div>
+                    </article>
+                    <article class="project-card">
+                        <a class="project-image" href="#contact" aria-label="สอบถามเกี่ยวกับ Weather Dashboard">
+                            <img src="https://placehold.co/800x560/354454/c9e2ef?text=Weather+Dashboard" alt="ตัวอย่างแดชบอร์ดแสดงข้อมูลสภาพอากาศ" loading="lazy"><span class="project-number">05</span><span class="project-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <div class="project-info"><div><p class="project-type">DASHBOARD · 2025</p><h3>Weather Dashboard</h3></div><p class="project-description">ทดลองออกแบบหน้าแสดงข้อมูลสภาพอากาศให้อ่านง่าย</p><div class="tags"><span>HTML</span><span>CSS</span><span>UI Design</span></div></div>
+                    </article>
+                    <article class="project-card">
+                        <a class="project-image" href="#contact" aria-label="สอบถามเกี่ยวกับ Daily Notes">
+                            <img src="https://placehold.co/800x560/4a4234/f0dfb8?text=Daily+Notes" alt="ตัวอย่างหน้าแอปบันทึกประจำวัน" loading="lazy"><span class="project-number">06</span><span class="project-arrow" aria-hidden="true">↗</span>
+                        </a>
+                        <div class="project-info"><div><p class="project-type">CREATIVE CODING · 2024</p><h3>Daily Notes</h3></div><p class="project-description">หน้าเว็บบันทึกความคิดในแต่ละวัน ดีไซน์อบอุ่นสบายตา</p><div class="tags"><span>JavaScript</span><span>CSS</span><span>HTML</span></div></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline การศึกษาและประสบการณ์ -->
+        <section class="section container" id="experience">
+            <div class="section-topline experience-heading">
+                <div class="section-heading"><p class="eyebrow">THE JOURNEY SO FAR</p><h2>เส้นทางของผม<span>.</span></h2></div>
+                <p class="section-aside">ทุกก้าวคือโอกาส<br>ในการเรียนรู้และเติบโต</p>
+            </div>
+            <div class="timeline">
+                <article class="timeline-item"><p class="timeline-date">2026 — ปัจจุบัน</p><div><h3>นักศึกษา · เทคโนโลยีสารสนเทศ</h3><p>ต่อยอดความรู้ด้านการออกแบบเว็บไซต์และพัฒนาโปรเจกต์ส่วนตัว</p></div><span class="timeline-marker" aria-hidden="true"></span></article>
+                <article class="timeline-item"><p class="timeline-date">2025</p><div><h3>เริ่มต้นเส้นทาง Front-end</h3><p>ฝึกสร้างเว็บไซต์ด้วย HTML, CSS และ JavaScript พร้อมเรียนรู้พื้นฐาน UX/UI</p></div><span class="timeline-marker" aria-hidden="true"></span></article>
+                <article class="timeline-item"><p class="timeline-date">2024</p><div><h3>ค้นพบความชอบด้านการออกแบบ</h3><p>เริ่มทดลองทำกราฟิกและออกแบบหน้าเว็บจากโปรเจกต์ในชั้นเรียน</p></div><span class="timeline-marker" aria-hidden="true"></span></article>
+            </div>
+        </section>
+
+        <!-- Contact: แก้ example email ให้เป็นอีเมลจริงเพื่อรับข้อความผ่านโปรแกรมอีเมล -->
+        <section class="contact-section" id="contact">
+            <div class="container contact-grid">
+                <div class="contact-copy"><p class="eyebrow">HAVE A PROJECT IN MIND?</p><h2>เริ่มบทสนทนา<br><span>กันได้เลยครับ</span></h2><p>มีไอเดียหรืออยากร่วมงานกัน? ส่งข้อความมาคุยกันได้เลย</p><a class="contact-email" href="mailto:hello@example.com">hello@example.com <span aria-hidden="true">↗</span></a></div>
+                <form class="contact-form" action="mailto:hello@example.com" method="post" enctype="text/plain">
+                    <label for="name">ชื่อของคุณ</label><input id="name" name="name" type="text" placeholder="เช่น ณัฐชา ใจดี" required>
+                    <label for="email">อีเมล</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+                    <label for="message">ข้อความ</label><textarea id="message" name="message" rows="4" placeholder="เล่าเกี่ยวกับไอเดียของคุณ..." required></textarea>
+                    <button class="button button-primary" type="submit">ส่งข้อความ <span aria-hidden="true">↗</span></button>
+                    <p class="form-note">แบบฟอร์มนี้ใช้โปรแกรมอีเมลที่ติดตั้งในอุปกรณ์ของคุณ</p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer และลิงก์โซเชียล: เปลี่ยน URL ให้เป็นบัญชีของคุณ -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a class="logo" href="#home">suttipong<span>.</span></a>
+            <p>ออกแบบและสร้างด้วยความตั้งใจ <span aria-hidden="true">✳</span></p>
+            <div class="social-links"><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="mailto:hello@example.com">Email ↗</a></div>
+            <small>© 2026 Suttipong Jate · All rights reserved</small>
+        </div>
+    </footer>
+</body>
+</html>
